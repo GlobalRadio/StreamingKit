@@ -4,8 +4,8 @@ import PackageDescription
 let package = Package(
     name: "StreamingKit",
     platforms: [
-        .iOS(.v10),
-        .tvOS("27.2")
+        .iOS("26.0"),
+        .tvOS("26.0")
     ],
     products: [
         .library(
